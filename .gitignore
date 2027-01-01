@@ -1,0 +1,7 @@
+# Lokala hämtningar och råmatchningar ska aldrig checkas in.
+ny_korning*/
+*.lst
+maskinell_granskningsko.csv
+snapshot.json
+__pycache__/
+*.pyc
